@@ -8,11 +8,11 @@
 <style>
 :root{--bg:#071b20;--panel:#102b32;--panel2:#153840;--teal:#20c7b5;--teal2:#83eee1;--white:#f4ffff;--muted:#a9c5c7;--line:#28515a}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#12454a 0,transparent 30%),var(--bg);color:var(--white);font-family:Tahoma,Arial,sans-serif}
-header{position:sticky;top:0;z-index:5;background:#071b20eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+header{position:sticky;top:0;z-index:5;background:#071b20ef;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
 .nav{max-width:1180px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}
 .brand{display:flex;align-items:center;gap:11px;font-weight:bold;font-size:23px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--teal),#087c7b);display:grid;place-items:center;color:#04282b;font-size:22px}
 nav{display:flex;gap:18px;align-items:center}nav a{color:var(--muted);text-decoration:none;font-size:14px}nav a:hover{color:var(--teal2)}
-button,.btn{border:0;border-radius:12px;padding:11px 16px;font:inherit;font-weight:bold;cursor:pointer;background:var(--teal);color:#062528}button:hover,.btn:hover{filter:brightness(1.08)}button.secondary{background:#1b4149;color:var(--white);border:1px solid var(--line)}
+button,.btn{border:0;border-radius:12px;padding:11px 16px;font:inherit;font-weight:bold;cursor:pointer;background:var(--teal);color:#062528}button:hover,.btn:hover{filter:brightness(1.08)}button.secondary{background:#1b4149;color:var(--white);border:1px solid var(--line)}button:disabled{opacity:.55;cursor:not-allowed}
 main{max-width:1180px;margin:auto;padding:28px 22px 60px}
 .hero{padding:42px 35px;border:1px solid #28616a;border-radius:26px;background:linear-gradient(110deg,#123b42,#0d292f 65%,#12504d);display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:25px;overflow:hidden}
 .eyebrow{color:var(--teal2);font-size:13px;font-weight:bold;letter-spacing:.3px}.hero h1{font-size:clamp(30px,5vw,52px);margin:13px 0;line-height:1.35}.hero h1 span{color:var(--teal2)}.hero p{color:#c3d9da;line-height:2;max-width:650px}.hero-art{min-height:190px;display:grid;place-items:center;position:relative}
@@ -22,11 +22,10 @@ main{max-width:1180px;margin:auto;padding:28px 22px 60px}
 .searchrow{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.searchrow input{flex:1;min-width:220px}
 input,select,textarea{width:100%;background:#092329;color:var(--white);border:1px solid var(--line);border-radius:11px;padding:12px 13px;font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--teal)}
 .filters{display:flex;gap:8px;flex-wrap:wrap}.chip{padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:#102d34;color:var(--muted);cursor:pointer;font-size:13px}.chip.active{background:#1c716d;color:white;border-color:#28b9aa}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(160deg,#123139,#0d252b);border:1px solid var(--line);border-radius:18px;overflow:hidden}.thumb{height:155px;background:linear-gradient(135deg,#15545a,#102a32);display:grid;place-items:center;position:relative;color:var(--teal2);font-size:48px}.thumb:after{content:"▶";position:absolute;display:grid;place-items:center;width:47px;height:47px;border-radius:50%;background:#20c7b5;color:#062528;font-size:17px;padding-right:2px}.cardbody{padding:15px}.tag{color:var(--teal2);font-size:11px}.card h3{margin:8px 0;font-size:17px}.card p{color:var(--muted);font-size:13px;line-height:1.8;min-height:44px}.cardfoot{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}.watch{padding:8px 12px;font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(160deg,#123139,#0d252b);border:1px solid var(--line);border-radius:18px;overflow:hidden}.thumb{height:155px;background:linear-gradient(135deg,#15545a,#102a32);display:grid;place-items:center;position:relative;color:var(--teal2);font-size:48px}.thumb:after{content:"▶";position:absolute;display:grid;place-items:center;width:47px;height:47px;border-radius:50%;background:#20c7b5;color:#062528;font-size:17px;padding-right:2px}.cardbody{padding:15px}.tag{color:var(--teal2);font-size:11px}.card h3{margin:8px 0;font-size:17px}.card p{color:var(--muted);font-size:13px;line-height:1.8;min-height:44px}.cardfoot{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;gap:8px}.watch{padding:8px 12px;font-size:12px}
 .empty{padding:35px;text-align:center;border:1px dashed var(--line);border-radius:16px;color:var(--muted);grid-column:1/-1}
 footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:13px;line-height:2}
-.modal{display:none;position:fixed;inset:0;background:#000b;z-index:20;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.dialog{width:min(720px,100%);max-height:90vh;overflow:auto;background:#0d282f;border:1px solid var(--line);border-radius:20px;padding:20px}.dialoghead{display:flex;justify-content:space-between;align-items:center;gap:10px}.dialog h2{margin:0 0 14px}.close{background:#1b4149;color:white;padding:7px 11px}.field{margin:13px 0}.field label{display:block;margin-bottom:7px;color:var(--muted);font-size:13px}.hint{font-size:12px;color:var(--muted);line-height:1.8}.video-frame{width:100%;aspect-ratio:16/9;background:#020b0e;border-radius:13px;margin-top:15px;overflow:hidden}.video-frame iframe,.video-frame video{width:100%;height:100%;border:0}
-.adminbox{background:#102f36;border:1px solid #28616a;padding:17px;border-radius:16px;margin-top:18px}.adminnames{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.adminnames span{background:#1b454c;border-radius:10px;padding:8px 11px;color:var(--teal2);font-size:13px}
+.modal{display:none;position:fixed;inset:0;background:#000b;z-index:20;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.dialog{width:min(720px,100%);max-height:90vh;overflow:auto;background:#0d282f;border:1px solid var(--line);border-radius:20px;padding:20px}.dialoghead{display:flex;justify-content:space-between;align-items:center;gap:10px}.dialog h2{margin:0 0 14px}.close{background:#1b4149;color:white;padding:7px 11px}.field{margin:13px 0}.field label{display:block;margin-bottom:7px;color:var(--muted);font-size:13px}.hint{font-size:12px;color:var(--muted);line-height:1.8}.video-frame{width:100%;aspect-ratio:16/9;background:#020b0e;border-radius:13px;margin-top:15px;overflow:hidden}.video-frame iframe,.video-frame video{width:100%;height:100%;border:0}.adminbox{background:#102f36;border:1px solid #28616a;padding:17px;border-radius:16px;margin-top:18px}.adminnames{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.adminnames span{background:#1b454c;border-radius:10px;padding:8px 11px;color:var(--teal2);font-size:13px}.status{font-size:12px;color:var(--teal2);line-height:1.8;min-height:20px}.admin-video{border:1px solid var(--line);border-radius:12px;padding:13px;margin:10px 0;background:#092329}.admin-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.admin-actions button{padding:8px 11px;font-size:12px}.danger{background:#733d43;color:#fff}
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding:28px 22px}.hero-art{display:none}.grid{grid-template-columns:repeat(2,1fr)}nav{display:none}}
 @media(max-width:520px){.grid{grid-template-columns:1fr}.nav{padding:12px 16px}.brand{font-size:19px}main{padding:20px 15px 45px}.hero h1{font-size:32px}}
 </style>
@@ -35,7 +34,7 @@ footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var
 <header><div class="nav">
  <div class="brand"><div class="logo">آ</div><div>آموزینو <small style="display:block;color:var(--muted);font-size:10px;font-weight:normal">AMOOZINO</small></div></div>
  <nav><a href="#home">خانه</a><a href="#courses">ویدئوها</a><a href="#about">درباره ما</a></nav>
- <button onclick="openAdmin()">پنل مدیران</button>
+ <div style="display:flex;gap:8px;align-items:center"><button class="secondary" id="accountBtn" onclick="openAuth()">ورود / ثبت‌نام</button><button id="adminBtn" onclick="openAdmin()" style="display:none">پنل مدیران</button></div>
 </div></header>
 <main>
 <section class="hero" id="home">
@@ -58,62 +57,82 @@ footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var
 </main>
 <footer>آموزینو | آموزش رایگان برای همه<br>© آموزینو</footer>
 
-<div class="modal" id="adminModal"><div class="dialog">
- <div class="dialoghead"><h2>پنل مدیران آموزینو</h2><button class="close" onclick="closeModal('adminModal')">✕</button></div>
- <p class="hint">این نسخه، پیش‌نمایش قابل اجرا روی همین دستگاه است. برای انتشار عمومی و حساب‌های مدیریتی امن، باید سایت به سرور و فضای ذخیره‌سازی متصل شود.</p>
- <div class="field"><label>نام مدیر</label><select id="manager"><option>علی‌رضا خیری</option><option>صدرا رجبی</option></select></div>
- <div class="field"><label>عنوان فیلم</label><input id="vtitle" placeholder="مثلاً آموزش فصل اول علوم"></div>
- <div class="field"><label>دسته‌بندی</label><select id="vcat"><option>علوم</option><option>ریاضی</option><option>فارسی</option><option>زبان</option><option>فناوری</option><option>سایر</option></select></div>
- <div class="field"><label>توضیحات کوتاه</label><textarea id="vdesc" rows="2" placeholder="درباره این فیلم بنویس..."></textarea></div>
- <div class="field"><label>لینک ویدئو (اختیاری؛ لینک مستقیم یا YouTube)</label><input id="vurl" placeholder="https://..."></div>
- <div class="field"><label>یا انتخاب فایل ویدئویی از دستگاه (فقط پیش‌نمایش محلی)</label><input id="vfile" type="file" accept="video/*"></div>
- <button onclick="addVideo()">افزودن فیلم به پیش‌نمایش</button>
- <p class="hint" id="adminMsg" style="margin-top:12px"></p>
+<div class="modal" id="authModal"><div class="dialog">
+ <div class="dialoghead"><h2>حساب کاربری آموزینو</h2><button class="close" onclick="closeModal('authModal')">✕</button></div>
+ <p class="hint">برای ارسال فیلم، ابتدا وارد حساب کاربری شو یا ثبت‌نام کن. پس از ثبت‌نام ممکن است لازم باشد ایمیلت را تأیید کنی.</p>
+ <div class="field"><label>ایمیل</label><input id="authEmail" type="email" autocomplete="email" placeholder="name@example.com"></div>
+ <div class="field"><label>رمز عبور</label><input id="authPassword" type="password" autocomplete="current-password" placeholder="رمز عبور"></div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap"><button onclick="signIn()">ورود</button><button class="secondary" onclick="signUp()">ثبت‌نام</button><button class="secondary" id="signOutBtn" onclick="signOut()" style="display:none">خروج از حساب</button></div>
+ <p class="status" id="authMsg"></p>
 </div></div>
+
+<div class="modal" id="adminModal"><div class="dialog">
+ <div class="dialoghead"><h2>پنل آموزینو</h2><button class="close" onclick="closeModal('adminModal')">✕</button></div>
+ <div id="uploadArea" style="display:none">
+  <h3>ارسال فیلم آموزشی</h3>
+  <div class="field"><label>عنوان فیلم</label><input id="vtitle" placeholder="مثلاً آموزش فصل اول علوم"></div>
+  <div class="field"><label>دسته‌بندی</label><select id="vcat"><option>علوم</option><option>ریاضی</option><option>فارسی</option><option>زبان</option><option>فناوری</option><option>سایر</option></select></div>
+  <div class="field"><label>توضیحات کوتاه</label><textarea id="vdesc" rows="2" placeholder="درباره این فیلم بنویس..."></textarea></div>
+  <div class="field"><label>فایل ویدئویی (حداکثر ۵۰ مگابایت)</label><input id="vfile" type="file" accept="video/mp4,video/webm,video/quicktime"></div>
+  <button id="uploadBtn" onclick="addVideo()">ارسال برای بررسی</button>
+  <p class="status" id="uploadMsg"></p>
+ </div>
+ <div id="reviewArea" style="display:none;margin-top:20px"><h3>بررسی فیلم‌های ارسالی</h3><div id="pendingVideos"></div><p class="status" id="reviewMsg"></p></div>
+ <p class="hint" id="adminHint">برای استفاده از این بخش وارد حساب کاربری شو.</p>
+</div></div>
+
 <div class="modal" id="watchModal"><div class="dialog">
  <div class="dialoghead"><h2 id="watchTitle">پخش فیلم</h2><button class="close" onclick="closeWatch()">✕</button></div>
  <div class="video-frame" id="player"></div><p id="watchDesc" class="hint"></p>
 </div></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
+const SUPABASE_URL='https://hcfjnpjkhtqyblbxgmvv.supabase.co';
+const SUPABASE_KEY='sb_publishable_02FQxDij5NNT9tQhxsJng_oUlOpIOY';
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const categories=['همه','علوم','ریاضی','فارسی','زبان','فناوری','سایر'];
-let active='همه';
-let videos=[
- {title:'به آموزینو خوش آمدید',cat:'سایر',desc:'به‌زودی فیلم‌های آموزشی در این بخش قرار می‌گیرند.',url:'',file:'',manager:'آموزینو'}
-];
-function renderFilters(){
- document.getElementById('filters').innerHTML=categories.map(c=>`<button class="chip ${active===c?'active':''}" onclick="setCat('${c}')">${c}</button>`).join('');
-}
+let active='همه',videos=[],currentUser=null,isAdmin=false;
+function showMessage(id,message){document.getElementById(id).textContent=message}
+function renderFilters(){document.getElementById('filters').innerHTML=categories.map(c=>`<button class="chip ${active===c?'active':''}" onclick="setCat('${c}')">${c}</button>`).join('')}
 function setCat(c){active=c;renderFilters();renderVideos()}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function loadVideos(){
+ const {data,error}=await db.from('videos').select('id,title,description,file_path,created_at,category').eq('status','approved').order('created_at',{ascending:false});
+ if(error){document.getElementById('videos').innerHTML='<div class="empty">بارگذاری ویدئوها انجام نشد. لطفاً بعداً دوباره تلاش کن.</div>';return}
+ videos=await Promise.all((data||[]).map(async v=>{const {data:signed}=await db.storage.from('videos').createSignedUrl(v.file_path,3600);return {...v,url:signed?.signedUrl||''}}));renderVideos();
+}
 function renderVideos(){
  const q=document.getElementById('search').value.trim().toLowerCase();
- const list=videos.filter(v=>(active==='همه'||v.cat===active)&&(`${v.title} ${v.desc} ${v.cat}`).toLowerCase().includes(q));
- document.getElementById('videos').innerHTML=list.length?list.map((v)=>`<article class="card"><div class="thumb">▶</div><div class="cardbody"><span class="tag">${v.cat}</span><h3>${escapeHtml(v.title)}</h3><p>${escapeHtml(v.desc||'فیلم آموزشی')}</p><div class="cardfoot"><span>آموزینو</span><button class="watch" onclick="watchVideo(${videos.indexOf(v)})">تماشا</button></div></div></article>`).join(''):'<div class="empty">فیلمی با این مشخصات پیدا نشد.</div>';
+ const list=videos.filter(v=>(active==='همه'||v.category===active)&&(`${v.title} ${v.description||''} ${v.category||''}`).toLowerCase().includes(q));
+ document.getElementById('videos').innerHTML=list.length?list.map(v=>`<article class="card"><div class="thumb">▶</div><div class="cardbody"><span class="tag">${escapeHtml(v.category||'سایر')}</span><h3>${escapeHtml(v.title)}</h3><p>${escapeHtml(v.description||'فیلم آموزشی')}</p><div class="cardfoot"><span>آموزینو</span><button class="watch" onclick="watchVideo('${v.id}')">تماشا</button></div></div></article>`).join(''):'<div class="empty">هنوز فیلم تأییدشده‌ای با این مشخصات وجود ندارد.</div>';
 }
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function openAdmin(){document.getElementById('adminModal').classList.add('show')}
+function openAuth(){document.getElementById('authModal').classList.add('show')}
+function openAdmin(){document.getElementById('adminModal').classList.add('show');if(currentUser){document.getElementById('adminHint').textContent='';document.getElementById('uploadArea').style.display='block';if(isAdmin){document.getElementById('reviewArea').style.display='block';loadPending()}}else{document.getElementById('adminHint').textContent='برای ارسال فیلم ابتدا وارد حساب کاربری شو.';document.getElementById('uploadArea').style.display='none';document.getElementById('reviewArea').style.display='none'}}
 function closeModal(id){document.getElementById(id).classList.remove('show')}
-function addVideo(){
- const title=document.getElementById('vtitle').value.trim(),cat=document.getElementById('vcat').value,desc=document.getElementById('vdesc').value.trim(),url=document.getElementById('vurl').value.trim(),file=document.getElementById('vfile').files[0],manager=document.getElementById('manager').value;
- if(!title){document.getElementById('adminMsg').textContent='لطفاً عنوان فیلم را وارد کن.';return}
- let fileUrl=file?URL.createObjectURL(file):'';
- videos.unshift({title,cat,desc,url,file:fileUrl,manager});
- renderFilters();renderVideos();
- document.getElementById('adminMsg').textContent='فیلم به پیش‌نمایش همین صفحه اضافه شد. برای ماندگاری و نمایش به همه، نسخه آنلاین و فضای ذخیره‌سازی لازم است.';
- ['vtitle','vdesc','vurl','vfile'].forEach(id=>document.getElementById(id).value='');
+async function signUp(){const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;if(!email||!password){showMessage('authMsg','ایمیل و رمز عبور را وارد کن.');return}const {error}=await db.auth.signUp({email,password});showMessage('authMsg',error?error.message:'ثبت‌نام انجام شد. ایمیلت را بررسی و حساب را تأیید کن؛ سپس وارد شو.')}
+async function signIn(){const email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;if(!email||!password){showMessage('authMsg','ایمیل و رمز عبور را وارد کن.');return}const {error}=await db.auth.signInWithPassword({email,password});if(error){showMessage('authMsg',error.message);return}closeModal('authModal');await refreshSession()}
+async function signOut(){await db.auth.signOut();closeModal('authModal');await refreshSession()}
+async function refreshSession(){const {data}=await db.auth.getSession();currentUser=data.session?.user||null;isAdmin=false;if(currentUser){const {data:adminData,error}=await db.rpc('is_admin');isAdmin=!error&&adminData===true}document.getElementById('accountBtn').textContent=currentUser?'حساب کاربری':'ورود / ثبت‌نام';document.getElementById('adminBtn').style.display=currentUser?'inline-block':'none';document.getElementById('signOutBtn').style.display=currentUser?'inline-block':'none';if(currentUser){showMessage('authMsg',`وارد شدی: ${currentUser.email}`)}await loadVideos()}
+async function addVideo(){
+ if(!currentUser){showMessage('uploadMsg','ابتدا وارد حساب کاربری شو.');return}
+ const title=document.getElementById('vtitle').value.trim(),category=document.getElementById('vcat').value,description=document.getElementById('vdesc').value.trim(),file=document.getElementById('vfile').files[0];
+ if(!title||!file){showMessage('uploadMsg','عنوان و فایل ویدئو را وارد کن.');return}
+ if(file.size>50*1024*1024){showMessage('uploadMsg','حجم فایل بیشتر از ۵۰ مگابایت است.');return}
+ const allowed=['video/mp4','video/webm','video/quicktime'];if(!allowed.includes(file.type)){showMessage('uploadMsg','فقط فایل MP4، WebM یا MOV مجاز است.');return}
+ const button=document.getElementById('uploadBtn');button.disabled=true;showMessage('uploadMsg','در حال بارگذاری فیلم...');
+ const safeName=file.name.replace(/[^a-zA-Z0-9._-]/g,'_'),path=`${currentUser.id}/${crypto.randomUUID()}-${safeName}`;
+ const {error:uploadError}=await db.storage.from('videos').upload(path,file,{contentType:file.type,upsert:false});
+ if(uploadError){showMessage('uploadMsg','خطا در بارگذاری: '+uploadError.message);button.disabled=false;return}
+ const {error:insertError}=await db.from('videos').insert({title,description,category,file_path:path,uploader_id:currentUser.id,status:'pending'});
+ if(insertError){showMessage('uploadMsg','فایل بارگذاری شد، اما ثبت اطلاعات ناموفق بود: '+insertError.message);button.disabled=false;return}
+ showMessage('uploadMsg','فیلم با موفقیت ارسال شد و پس از بررسی مدیران نمایش داده می‌شود.');['vtitle','vdesc','vfile'].forEach(id=>document.getElementById(id).value='');button.disabled=false;
 }
-function watchVideo(i){
- const v=videos[i];document.getElementById('watchTitle').textContent=v.title;document.getElementById('watchDesc').textContent=v.desc||'';
- let src=v.file||v.url||'';
- const player=document.getElementById('player');
- if(v.file){player.innerHTML='<video controls autoplay src="'+v.file+'"></video>'}
- else if(/youtube\.com\/watch\?v=|youtu\.be\//.test(src)){
-  let id=src.includes('youtu.be/')?src.split('youtu.be/')[1].split(/[?&]/)[0]:(new URL(src)).searchParams.get('v');
-  player.innerHTML='<iframe allowfullscreen src="https://www.youtube.com/embed/'+encodeURIComponent(id)+'"></iframe>';
- }else if(src){player.innerHTML='<video controls autoplay src="'+escapeHtml(src)+'"></video>'}
- else{player.innerHTML='<div style="height:100%;display:grid;place-items:center;color:#a9c5c7;text-align:center;padding:20px">هنوز لینکی برای این فیلم ثبت نشده است.</div>'}
- document.getElementById('watchModal').classList.add('show');
-}
+async function loadPending(){if(!isAdmin)return;const {data,error}=await db.from('videos').select('id,title,description,category,created_at').eq('status','pending').order('created_at',{ascending:true});if(error){document.getElementById('pendingVideos').textContent='دریافت فهرست ناموفق بود: '+error.message;return}document.getElementById('pendingVideos').innerHTML=data.length?data.map(v=>`<div class="admin-video"><strong>${escapeHtml(v.title)}</strong><p class="hint">${escapeHtml(v.category||'سایر')} — ${escapeHtml(v.description||'بدون توضیحات')}</p><div class="admin-actions"><button onclick="reviewVideo('${v.id}','approved')">تأیید و انتشار</button><button class="danger" onclick="reviewVideo('${v.id}','rejected')">رد کردن</button></div></div>`).join(''):'<p class="hint">فیلمی در انتظار بررسی نیست.</p>'}
+async function reviewVideo(id,status){if(!isAdmin)return;const {error}=await db.rpc('review_video',{p_video_id:id,p_status:status});if(error){showMessage('reviewMsg','انجام نشد: '+error.message);return}showMessage('reviewMsg',status==='approved'?'فیلم تأیید و منتشر شد.':'فیلم رد شد.');await loadPending();await loadVideos()}
+async function watchVideo(id){const v=videos.find(x=>x.id===id);if(!v)return;document.getElementById('watchTitle').textContent=v.title;document.getElementById('watchDesc').textContent=v.description||'';const player=document.getElementById('player');player.innerHTML=v.url?`<video controls autoplay src="${escapeHtml(v.url)}"></video>`:'<div style="height:100%;display:grid;place-items:center;color:#a9c5c7">ویدئو در دسترس نیست.</div>';document.getElementById('watchModal').classList.add('show')}
 function closeWatch(){closeModal('watchModal');document.getElementById('player').innerHTML=''}
-renderFilters();renderVideos();
+db.auth.onAuthStateChange(()=>{setTimeout(refreshSession,0)});
+renderFilters();refreshSession();
 </script>
 </body></html>
